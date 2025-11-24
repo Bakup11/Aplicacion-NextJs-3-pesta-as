@@ -1,0 +1,60 @@
+.container {
+padding: 20px;
+}
+
+
+.page h2 {
+font-size: 28px;
+color:#ffffff;
+}
+
+
+.image {
+width: 100%;
+border-radius: 12px;
+margin-top: 20px;
+}
+
+
+.card-list {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 15px;
+margin-bottom: 20px;
+}
+
+
+.card {
+background: #ffffff;
+border-radius: 12px;
+padding: 15px;
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+transition: transform 0.2s;
+color:black;
+}
+
+
+.card:hover {
+transform: translateY(-4px);
+}
+
+
+.card img {
+width: 100%;
+border-radius: 8px;
+margin-bottom: 10px;
+}
+
+
+.map {
+width: 100%;
+border-radius: 10px;
+border: none;
+height: 300px;
+}
+
+
+.info-list li {
+margin: 10px 0;
+font-size: 18px;
+}

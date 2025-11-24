@@ -1,1 +1,0 @@
-# Aplicacion-NextJs-3-pesta-as
